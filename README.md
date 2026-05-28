@@ -1,5 +1,5 @@
 # My-Projects
-Hai this is my learning Tasks using Python programming language.
+Hi this is my learning Tasks using Python programming language.
 As this help's me to improve my coding in python and improves coding knowledge.
 The code is written in very simple and understandable formate .
 
